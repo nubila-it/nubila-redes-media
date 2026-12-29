@@ -1,0 +1,119 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Tía Susi",
+ "INICIAL": "S",
+ "PASTELES": [
+  "celeste",
+  "manteca",
+  "rosa",
+  "lavanda"
+ ],
+ "GANCHO": [
+  "POV: tu tía",
+  "te pide un código"
+ ],
+ "PORTADA": [
+  "Tu tía te pide",
+  "un código"
+ ],
+ "GLOBO": [
+  "Me pasás el código",
+  "que te llegó?"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Hola mi amor! Una cosita"
+   ],
+   "13:02"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Te mandé un código",
+    "por error al celu"
+   ],
+   "13:02"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Me lo pasás?"
+   ],
+   "13:03"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Tía, te llamo"
+   ],
+   "13:04"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "No puedo hablar!!",
+    "Pasámelo por acá"
+   ],
+   "13:04"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Dale tía, es el 73"
+  ],
+  [
+   7.7,
+   8.45,
+   "Tía, te lla"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Pará:",
+    "no es tu tía"
+   ],
+   [
+    "Le robaron la cuenta",
+    "y ahora van por la tuya"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Si no atiende,",
+    "es estafa"
+   ],
+   [
+    "Llamala siempre antes"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Primero",
+  "llamá",
+  [
+   "Mandáselo a tu tía",
+   "antes de que le pase"
+  ]
+ ]
+}

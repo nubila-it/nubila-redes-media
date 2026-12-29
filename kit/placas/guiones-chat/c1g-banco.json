@@ -1,0 +1,120 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Banco (no agendado)",
+ "INICIAL": "B",
+ "PASTELES": [
+  "lavanda",
+  "rosa",
+  "celeste",
+  "manteca"
+ ],
+ "GANCHO": [
+  "POV: el banco",
+  "te escribe un sábado"
+ ],
+ "PORTADA": [
+  "Tu banco",
+  "no te escribe así"
+ ],
+ "GLOBO": [
+  "Detectamos una",
+  "compra de $480.000"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Detectamos una compra",
+    "de $480.000"
+   ],
+   "22:10"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "¿La reconoce?"
+   ],
+   "22:10"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Pase su clave y",
+    "la anulamos ya"
+   ],
+   "22:11"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Llamo yo al banco"
+   ],
+   "22:12"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "No corte! Va a perder",
+    "la plata"
+   ],
+   "22:12"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "No fui yo! Mi clave es"
+  ],
+  [
+   7.7,
+   8.45,
+   "Llamo yo al b"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Esa compra",
+    "no existe"
+   ],
+   [
+    "Es un susto para que",
+    "les des la clave"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "El apuro",
+    "es la trampa"
+   ],
+   [
+    "Tu banco no pide claves"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Cortá y",
+  "llamá vos",
+  [
+   "Al número que figura",
+   "en tu tarjeta"
+  ]
+ ]
+}

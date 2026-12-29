@@ -1,0 +1,120 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Casa en la costa",
+ "INICIAL": "C",
+ "PASTELES": [
+  "celeste",
+  "rosa",
+  "manteca",
+  "verde"
+ ],
+ "GANCHO": [
+  "POV: encontraste",
+  "la casa ideal"
+ ],
+ "PORTADA": [
+  "La casa ideal",
+  "no existía"
+ ],
+ "GLOBO": [
+  "Señame hoy",
+  "y te la guardo"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Queda una sola semana",
+    "de enero"
+   ],
+   "11:15"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "A mitad de precio"
+   ],
+   "11:15"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Señame ahora",
+    "y te la guardo"
+   ],
+   "11:16"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Hacemos videollamada?"
+   ],
+   "11:18"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "No puedo. Hay otro",
+    "interesado, eh"
+   ],
+   "11:18"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Uh, dale! Pasame el alias"
+  ],
+  [
+   7.7,
+   8.45,
+   "Hacemos videoll"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Frená: no",
+    "la señes"
+   ],
+   [
+    "Precio de regalo y apuro:",
+    "dos señales de estafa"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "No la muestra",
+    "porque no existe"
+   ],
+   [
+    "Buscá las fotos en Google"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Sin verla,",
+  "no se paga",
+  [
+   "Mandáselo a quien",
+   "busca casa para enero"
+  ]
+ ]
+}

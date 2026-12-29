@@ -1,0 +1,119 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Comprador (nuevo)",
+ "INICIAL": "C",
+ "PASTELES": [
+  "verde",
+  "lavanda",
+  "manteca",
+  "rosa"
+ ],
+ "GANCHO": [
+  "POV: te compran",
+  "y te apuran"
+ ],
+ "PORTADA": [
+  "Vendiste,",
+  "pero no cobraste"
+ ],
+ "GLOBO": [
+  "Ya te transferí,",
+  "mandalo hoy"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Ya te transferí!",
+    "Ahí va el comprobante"
+   ],
+   "17:20"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Me lo mandás hoy?"
+   ],
+   "17:20"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Está el envío abajo"
+   ],
+   "17:21"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Todavía no me entró"
+   ],
+   "17:22"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "Pero si ahí está",
+    "el comprobante!!"
+   ],
+   "17:22"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Genial, ya te lo bajo"
+  ],
+  [
+   7.7,
+   8.45,
+   "Todavía no me e"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Una captura",
+    "no es plata"
+   ],
+   [
+    "Un comprobante se edita",
+    "en dos minutos"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Si no entró,",
+    "no se entrega"
+   ],
+   [
+    "Mirá tu cuenta, no la foto"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Primero cobrá,",
+  "después entregá",
+  [
+   "Mandáselo a alguien",
+   "que vende por redes"
+  ]
+ ]
+}

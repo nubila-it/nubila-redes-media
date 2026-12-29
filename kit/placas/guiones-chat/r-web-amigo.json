@@ -1,0 +1,119 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Fede",
+ "INICIAL": "F",
+ "PASTELES": [
+  "manteca",
+  "celeste",
+  "verde",
+  "lavanda"
+ ],
+ "GANCHO": [
+  "POV: tu amigo",
+  "entra a tu web"
+ ],
+ "PORTADA": [
+  "Tu web espanta",
+  "y no te avisa"
+ ],
+ "GLOBO": [
+  "Tu página dice",
+  "que no es segura"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Che, entré a tu web"
+   ],
+   "18:40"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Me dice que el sitio",
+    "no es seguro"
+   ],
+   "18:40"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Te hackearon?"
+   ],
+   "18:41"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Desde cuándo sale?"
+   ],
+   "18:43"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "Ni idea. Yo cerré",
+    "y me fui, jaja"
+   ],
+   "18:43"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Qué? Si a mí me anda"
+  ],
+  [
+   7.7,
+   8.45,
+   "Desde cuándo s"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Tranqui:",
+    "falta el candado"
+   ],
+   [
+    "Es el certificado SSL:",
+    "venció o nunca se puso"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Tus clientes",
+    "hacen lo mismo"
+   ],
+   [
+    "Pero no te avisan"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Entrá a tu web",
+  "desde otro celu",
+  [
+   "Si no ves el candado,",
+   "escribinos"
+  ]
+ ]
+}

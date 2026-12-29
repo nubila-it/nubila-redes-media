@@ -22,7 +22,7 @@ def html(p, out):
         f = t == "foto"; col = "#fff" if f else AZUL; a = acf if f else ac; e = p.get("escala", 1)
         velo = '<div class=a style="inset:0;background:linear-gradient(180deg,rgba(5,22,44,.72) 0%,rgba(5,22,44,0) 19%,rgba(5,22,44,0) 40%,rgba(5,22,44,.72) 62%,rgba(5,20,40,.95) 100%)"></div>' if f else ""
         up = 330 if tt else 0
-        s = css + f'<img class=a src="data:image/jpeg;base64,{foto64(p["imagen"],1400)}" style="inset:0;width:100%;height:100%;object-fit:cover;object-position:50% {p.get("y",50)}%;transform:scale({e});transform-origin:50% 100%">{velo}' + logo(col, 150 if tt else 62)
+        s = css + f'<img class=a src="data:image/jpeg;base64,{foto64(p["imagen"],1400)}" style="inset:0;width:100%;height:100%;object-fit:cover;object-position:50% {p.get("y",50)}%;transform:scale({e});transform-origin:50% 100%">{velo}' + (f'<div class=a style="left:0;right:0;top:0;height:215px;background:linear-gradient(180deg,{bg} 62%,transparent)"></div>' if p.get("tapa") else "") + logo(col, 150 if tt else 62)
         s += f'<div class="a t" style="bottom:{230+up}px;color:{col}"><div data-m={p.get("t1",120)}>{p["l1"]}</div><div data-m={p.get("t2",185)} style="color:{a}">{p["l2"]}</div></div>'
         if p.get("bajada"): s += f'<div class=a style="left:60px;right:60px;bottom:{152+up}px;text-align:center;font-weight:700;font-size:36px;color:{col}">{p["bajada"]}</div>'
         if not p.get("sobria"): s += pie("#fff" if f else AZUL, AZUL if f else "#fff", p.get("pie", "www.nubilait.com"), 64+up)
