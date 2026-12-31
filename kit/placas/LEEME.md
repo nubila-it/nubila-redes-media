@@ -4,7 +4,7 @@ Todo con el estilo vigente: `nit-feed-instagram` y `nit-tiktok-variantes`. No ne
 
 ## Placas, carruseles, fotos de TikTok e historias
 Desde `kit/`: `python3 placas/placas.py piezas.json salida/` (Playwright con Chromium y Pillow). `piezas.json` es una lista; `ejemplo-gen.py` muestra cómo se arma. Tipos:
-- `foto` y `pastel`: portada, publicidad o feriado. `imagen`, `l1`, `l2`, `bajada`, `pie`, `color`; `sobria: 1` saca el botón (fechas sensibles); `tapa: 1` limpia el fondo detrás del logo; `alto: 1920` para vertical.
+- `foto` y `pastel`: portada, publicidad o feriado. `imagen`, `l1`, `l2`, `bajada`, `pie`, `color`; `sobria: 1` saca el botón (fechas sensibles); `tapa: 1` limpia el fondo detrás del logo; `alto: 1920` para vertical; `logo_y` baja el logo (300 en portadas de reel, para que entre en el recorte 3:4).
 - `interior`: placa interior con tarjeta (`n`, `titulo`, `texto`, `fuente`).
 - `par`: «Se va / Se queda».
 - `historia`: aviso con la portada adentro (`portada`, `l1`, `l2`).

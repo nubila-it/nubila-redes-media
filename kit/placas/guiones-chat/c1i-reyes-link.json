@@ -1,0 +1,120 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Correo (no agendado)",
+ "INICIAL": "C",
+ "PASTELES": [
+  "rosa",
+  "celeste",
+  "manteca",
+  "verde"
+ ],
+ "GANCHO": [
+  "POV: los Reyes",
+  "te mandan un link"
+ ],
+ "PORTADA": [
+  "Tu regalo",
+  "está retenido"
+ ],
+ "GLOBO": [
+  "Pague $1.890",
+  "y sale hoy"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Su regalo de Reyes",
+    "está retenido"
+   ],
+   "09:06"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Falta pagar $1.890"
+   ],
+   "09:06"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Pague en este link",
+    "y sale hoy"
+   ],
+   "09:07"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Busco yo el envío"
+   ],
+   "09:09"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "Último aviso! Se",
+    "devuelve en 1 hora"
+   ],
+   "09:09"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Uh, el regalo del nene!"
+  ],
+  [
+   7.7,
+   8.45,
+   "Busco yo el en"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Melchor no",
+    "cobra envío"
+   ],
+   [
+    "Es un link para robarte",
+    "los datos de la tarjeta"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "No toques",
+    "ese link"
+   ],
+   [
+    "Entrá vos a la web oficial"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "El seguimiento,",
+  "buscalo vos",
+  [
+   "En la página del correo,",
+   "nunca desde el mensaje"
+  ]
+ ]
+}

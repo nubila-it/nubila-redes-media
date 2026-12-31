@@ -1,0 +1,120 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Jefe (número nuevo)",
+ "INICIAL": "J",
+ "PASTELES": [
+  "manteca",
+  "lavanda",
+  "rosa",
+  "celeste"
+ ],
+ "GANCHO": [
+  "POV: tu jefe",
+  "te escribe apurado"
+ ],
+ "PORTADA": [
+  "Tu jefe no",
+  "te escribió"
+ ],
+ "GLOBO": [
+  "Pagá esta factura",
+  "y no me llames"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Hola, soy Martín.",
+    "Cambié de número"
+   ],
+   "10:31"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Estoy en una reunión"
+   ],
+   "10:31"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Pagame esta factura",
+    "y después te explico"
+   ],
+   "10:32"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Te llamo al de siempre"
+   ],
+   "10:34"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "No me llames.",
+    "Pagala ya!"
+   ],
+   "10:34"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Dale! Pasame el CBU"
+  ],
+  [
+   7.7,
+   8.45,
+   "Te llamo al de"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Tu jefe",
+    "no es tu jefe"
+   ],
+   [
+    "Vieron su nombre en redes",
+    "y te escriben a vos"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Pedido raro,",
+    "doble control"
+   ],
+   [
+    "Confirmá por otro medio"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Un pago,",
+  "dos personas",
+  [
+   "Una lo pide,",
+   "otra lo confirma"
+  ]
+ ]
+}

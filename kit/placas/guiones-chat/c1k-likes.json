@@ -1,0 +1,120 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Lucía, RR. HH.",
+ "INICIAL": "L",
+ "PASTELES": [
+  "lavanda",
+  "verde",
+  "celeste",
+  "rosa"
+ ],
+ "GANCHO": [
+  "POV: te pagan",
+  "por dar likes"
+ ],
+ "PORTADA": [
+  "Te pagan",
+  "por dar likes"
+ ],
+ "GLOBO": [
+  "$45.000 por día",
+  "desde tu casa"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Trabajo desde casa:",
+    "$45.000 por día"
+   ],
+   "15:20"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Solo tenés que dar likes"
+   ],
+   "15:20"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Ahí te mandé $5.000",
+    "de prueba"
+   ],
+   "15:41"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "Y ahora qué hago?"
+   ],
+   "15:44"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "Depositá $80.000",
+    "y ganás el triple"
+   ],
+   "15:44"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "Era posta! Me pagaron"
+  ],
+  [
+   7.7,
+   8.45,
+   "Y ahora qué h"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Te pagan para",
+    "que confíes"
+   ],
+   [
+    "Después te piden plata",
+    "para seguir"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Ahí está",
+    "la estafa"
+   ],
+   [
+    "Ese depósito no vuelve"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Un trabajo",
+  "no te cobra",
+  [
+   "Mandáselo a quien",
+   "está buscando laburo"
+  ]
+ ]
+}

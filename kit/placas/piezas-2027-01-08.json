@@ -1,0 +1,260 @@
+[
+{
+"id": "a01",
+"tipo": "pastel",
+"color": "lavanda",
+"imagen": "img/0.jpg",
+"l1": "Tu WhatsApp ahora",
+"l2": "escribe solo",
+"bajada": "Cómo programar un mensaje, paso a paso",
+"pie": "Deslizá →"
+},
+{
+"id": "a02",
+"tipo": "interior",
+"color": "celeste",
+"titulo": "¿Qué cambió?",
+"texto": "Escribís el mensaje ahora y WhatsApp lo manda el día y a la hora que elijas.",
+"fuente": "Fuente: blog oficial de WhatsApp, 25/11/2026"
+},
+{
+"id": "a03",
+"tipo": "interior",
+"color": "manteca",
+"titulo": "¿Cómo se hace?",
+"texto": "Escribí el mensaje, dejá apretado el botón de enviar y elegí fecha y hora."
+},
+{
+"id": "a04",
+"tipo": "interior",
+"color": "verde",
+"titulo": "De 10 minutos a 14 días",
+"texto": "Con ese margen podés programar. Sirve en grupos, con texto, fotos y videos."
+},
+{
+"id": "a05",
+"tipo": "interior",
+"color": "rosa",
+"titulo": "¿Y si tu celu está apagado?",
+"texto": "Sale igual. Si te arrepentís, lo borrás antes de que se mande."
+},
+{
+"id": "a06",
+"tipo": "interior",
+"color": "celeste",
+"titulo": "¿No te aparece?",
+"texto": "Está llegando de a poco. Actualizá la app y volvé a probar."
+},
+{
+"id": "a07",
+"tipo": "interior",
+"color": "lavanda",
+"titulo": "Dejá estos 3 listos hoy",
+"texto": "El recordatorio del turno.<br>El aviso de feriado.<br>El «¿te llegó todo bien?».",
+"pie": "www.nubilait.com"
+},
+{
+"id": "b01",
+"tipo": "pastel",
+"color": "manteca",
+"imagen": "img/2.jpg",
+"l1": "Este mail te hace",
+"l2": "quedar mal",
+"bajada": "4 razones para tener uno con tu marca",
+"pie": "Deslizá →"
+},
+{
+"id": "b02",
+"tipo": "par",
+"color": "rosa",
+"va": "tulocal77<br>@gmail.com",
+"queda": "ventas<br>@tulocal.com.ar"
+},
+{
+"id": "b03",
+"tipo": "interior",
+"color": "celeste",
+"titulo": "Tu marca, en cada mail",
+"texto": "Va después de la arroba. Te leen el nombre aunque no abran el mensaje.",
+"n": "1"
+},
+{
+"id": "b04",
+"tipo": "interior",
+"color": "verde",
+"titulo": "Nadie más lo puede crear",
+"texto": "Un Gmail parecido al tuyo lo abre cualquiera. Tu dominio es solo tuyo.",
+"n": "2"
+},
+{
+"id": "b05",
+"tipo": "interior",
+"color": "lavanda",
+"titulo": "Una cuenta para cada cosa",
+"texto": "ventas@, turnos@, hola@. Si alguien se va, la cuenta queda en el negocio.",
+"n": "3"
+},
+{
+"id": "b06",
+"tipo": "interior",
+"color": "rosa",
+"titulo": "Viene con el hosting",
+"texto": "Nuestro plan Personal trae 5 cuentas. Profesional y Negocio, ilimitadas.",
+"n": "4"
+},
+{
+"id": "b07",
+"tipo": "interior",
+"color": "manteca",
+"titulo": "¿Lo armamos?",
+"texto": "Escribinos y te ayudamos con tu dominio y tu mail.",
+"pie": "www.nubilait.com",
+"t": 108
+},
+{
+"id": "r-portada",
+"tipo": "foto",
+"color": "lavanda",
+"imagen": "img/1.jpg",
+"l1": "Borró todo.",
+"l2": "¿Y la copia?",
+"sobria": 1,
+"alto": 1920,
+"logo_y": 300
+},
+{
+"id": "e4-2",
+"tipo": "interior",
+"color": "celeste",
+"titulo": "La web",
+"texto": "<b>Enero:</b> «Este mes la actualizo».<br><br><b>Diciembre:</b> sigue la promo de 2023.",
+"t": 124,
+"alto": 1920
+},
+{
+"id": "e4-3",
+"tipo": "interior",
+"color": "manteca",
+"titulo": "El Excel",
+"texto": "<b>Enero:</b> stock.xlsx<br><br><b>Diciembre:</b> stock_final_FINAL<br>_este_sí (3).xlsx",
+"t": 124,
+"alto": 1920
+},
+{
+"id": "e4-4",
+"tipo": "interior",
+"color": "rosa",
+"titulo": "El posnet",
+"texto": "<b>Enero:</b> anda perfecto.<br><br><b>Diciembre:</b> anda si lo acercás a la ventana.",
+"t": 124,
+"alto": 1920
+},
+{
+"id": "e4-5",
+"tipo": "interior",
+"color": "lavanda",
+"titulo": "La impresora",
+"texto": "<b>Enero:</b> recién comprada.<br><br><b>Diciembre:</b> imprime cuando ella quiere.",
+"t": 124,
+"alto": 1920
+},
+{
+"id": "e4-6",
+"tipo": "interior",
+"color": "celeste",
+"titulo": "El DT (vos)",
+"texto": "<b>Enero:</b> «Este año me organizo».<br><br><b>Diciembre:</b> «El que viene, sí».",
+"t": 124,
+"alto": 1920
+},
+{
+"id": "e4-7",
+"tipo": "interior",
+"color": "verde",
+"titulo": "¿Quién es el 10 de tu equipo?",
+"texto": "Contanos en los comentarios y mandáselo a tu socio.<br><br>@nubilait",
+"t": 112,
+"alto": 1920
+},
+{
+"id": "h1-2",
+"tipo": "interior",
+"color": "manteca",
+"titulo": "«Su cuenta se cierra hoy. Valide acá»",
+"texto": "¿Estafa o real?<br>Pensalo y deslizá",
+"t": 100,
+"alto": 1920
+},
+{
+"id": "h1-3",
+"tipo": "interior",
+"color": "manteca",
+"titulo": "Estafa",
+"texto": "Apuro y link en el mismo mensaje: mala señal. Entrá vos a la app.",
+"t": 150,
+"alto": 1920
+},
+{
+"id": "h1-4",
+"tipo": "interior",
+"color": "lavanda",
+"titulo": "«Tu código es 482-913. No lo compartas»",
+"texto": "¿Estafa o real?<br>Pensalo y deslizá",
+"t": 100,
+"alto": 1920
+},
+{
+"id": "h1-5",
+"tipo": "interior",
+"color": "lavanda",
+"titulo": "Real, pero ojo",
+"texto": "Si no lo pediste vos, alguien está probando con tu número. No se lo pases a nadie.",
+"t": 130,
+"alto": 1920
+},
+{
+"id": "h1-6",
+"tipo": "interior",
+"color": "rosa",
+"titulo": "«Soy de soporte. Instalá esta app»",
+"texto": "¿Estafa o real?<br>Pensalo y deslizá",
+"t": 100,
+"alto": 1920
+},
+{
+"id": "h1-7",
+"tipo": "interior",
+"color": "rosa",
+"titulo": "Estafa",
+"texto": "Con esa app pueden ver tu pantalla. Cortá.<br><br>¿Cuántas acertaste?<br>@nubilait",
+"t": 150,
+"alto": 1920
+},
+{
+"id": "h-a",
+"tipo": "historia",
+"color": "manteca",
+"portada": "a01.jpg",
+"l1": "Nuevo carrusel",
+"l2": "probalo hoy",
+"hp": 925
+},
+{
+"id": "h-r",
+"tipo": "historia",
+"color": "verde",
+"portada": "r-portada.jpg",
+"l1": "Nuevo reel",
+"l2": "¿tenés copia?",
+"hp": 950
+},
+{
+"id": "h-b",
+"tipo": "historia",
+"color": "celeste",
+"portada": "b01.jpg",
+"l1": "Nuevo carrusel",
+"l2": "mirá el tuyo",
+"hp": 925
+}
+]

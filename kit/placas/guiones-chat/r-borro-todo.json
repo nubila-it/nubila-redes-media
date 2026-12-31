@@ -1,0 +1,119 @@
+{
+ "DUR": 15.5,
+ "FIN": 12.9,
+ "NOMBRE": "Nico (local)",
+ "INICIAL": "N",
+ "PASTELES": [
+  "verde",
+  "rosa",
+  "lavanda",
+  "celeste"
+ ],
+ "GANCHO": [
+  "POV: te escribe Nico",
+  "y borró todo"
+ ],
+ "PORTADA": [
+  "Borró todo.",
+  "¿Y la copia?"
+ ],
+ "GLOBO": [
+  "Borré los pedidos",
+  "sin querer"
+ ],
+ "MSGS": [
+  [
+   0,
+   "in",
+   [
+    "Jefa, no te enojes"
+   ],
+   "17:52"
+  ],
+  [
+   1.2,
+   "in",
+   [
+    "Borré la carpeta",
+    "de los pedidos"
+   ],
+   "17:52"
+  ],
+  [
+   2.3,
+   "in",
+   [
+    "Y vacié la papelera"
+   ],
+   "17:53"
+  ],
+  [
+   8.5,
+   "out",
+   [
+    "La última copia",
+    "de cuándo es?"
+   ],
+   "17:55"
+  ],
+  [
+   10.4,
+   "in",
+   [
+    "Qué copia?"
+   ],
+   "17:55"
+  ]
+ ],
+ "TIPEO": [
+  [
+   3.3,
+   4.8,
+   "NICO. Decime que es joda"
+  ],
+  [
+   7.7,
+   8.45,
+   "La última co"
+  ]
+ ],
+ "ESCRIBE": [
+  [
+   9.4,
+   10.4
+  ]
+ ],
+ "CARTEL": [
+  [
+   5.0,
+   7.3,
+   [
+    "Respirá:",
+    "¿hay copia?"
+   ],
+   [
+    "Si hay, se recupera.",
+    "Si no, de cero"
+   ]
+  ],
+  [
+   11.4,
+   12.9,
+   [
+    "Si nadie la hace,",
+    "no existe"
+   ],
+   [
+    "Que se haga sola"
+   ]
+  ]
+ ],
+ "CIERRE": [
+  "Hoy mismo,",
+  "hacé una copia",
+  [
+   "Mandáselo al Nico",
+   "de tu trabajo"
+  ]
+ ]
+}
